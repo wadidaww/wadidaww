@@ -39,18 +39,20 @@ So yeah — a lot of hats 🎩. Always up for trying on more and yet still learn
 
 ## Brag shelf
 
+If we’ve ever been stuck on the same contest problem, come say hi 👋 I’m finally ready to hear how you solved it.
+
 - **Future Stars of Huawei Compiler Technologies Laboratory Employee Award — Leibniz 2025**
 - **ICPC Silver Medalist** — Asia Jakarta 2022
 - **Gold Medalist** — Open KSN/OSN Computer Indonesia 2021
 - **Champion** — COMPFEST 14 Senior National Competitive Programming 2022
 - **7th Place** — Codegoda by Agoda 2022 (49,466 participants from 66 countries)
-- **Rank 7** — Shopee Code League in Asia 2021
+- **7th Place** — Shopee Code League in Asia 2021. *Seventh twice. I swear I didn’t hardcode it.*
 - **Top 0.04% globally** on LeetCode (`kresna`)
 - Coached students to **IOI 2022 Silver**, **APIO Bronze**, and multiple national medals
 
 ## Projects that keep things interesting
 
-- **[automated-trading-py](https://github.com/wadidaww/automated-trading-py)** — End-to-end automated trading system: market data fetching, signal generation, order execution, evaluation. Python all the way.
+- **automated-trading-py** (private) — From market data and trading signals to order execution and evaluation. Python all the way. [Read more under Trading Systems](https://kresna.creactivate.dev/#projects).
 - **[FIX-Protocol](https://github.com/wadidaww/FIX-Protocol)** — Simplified FIX protocol in C++. Sometimes you gotta talk to exchanges.
 - **[coding-agent](https://github.com/wadidaww/coding-agent)** — AI-powered coding agent exploring LLMs and developer tooling.
 - **[ascendnpu-ir-skills](https://github.com/wadidaww/ascendnpu-ir-skills)** — Skills and tooling around Ascend NPU IR. Work-related, but still fun.
@@ -63,25 +65,25 @@ So yeah — a lot of hats 🎩. Always up for trying on more and yet still learn
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wadidaww&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=wadidaww&theme=radical&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=wadidaww&show_icons=true&theme=radical&hide_border=true" alt="Kresna’s GitHub stats" width="48%" />
+  <img src="https://streak-stats.demolab.com/?user=wadidaww&theme=radical&hide_border=true" alt="Kresna’s GitHub contribution streak" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wadidaww&layout=compact&theme=radical&hide_border=true" width="60%" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=wadidaww&layout=compact&theme=radical&hide_border=true" alt="Most used languages in Kresna’s public repositories" width="60%" />
 </p>
 
 <p align="center">
-  <img src="https://kresna-personal-website.vercel.app/api/counter?key=github&type=badge&label=hi%20there!" alt="Hi there!">
+  <img src="https://kresna.creactivate.dev/api/counter?key=github&type=badge&label=hi%20there!" alt="Hi there!">
 </p>
 
 ## Let's make something cool
 
 Got a wild idea? A bug that won't die? A team that needs another brain? Let's chat.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kresna-kirana-kusjantono)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kresna-kirana-kusjantono/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/kresna)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/kresna)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/kresna/)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kresnakiranakusjantono@gmail.com)
 
 ---
