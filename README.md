@@ -1,29 +1,20 @@
-# Hey, Kresna here 👋
+# Hi, I’m Kresna Kirana Kusjantono 👋
 
-👋Hello World 🌐! Let's turn coffee and curiosity into code 💻, and “what if we built…” 💡 into “okay, it’s live.” 🚀
+I’m a **C++ software engineer** at Huawei Hong Kong Research Center. I build **AI compilers** for Ascend neural processing units (NPUs) using MLIR.
 
-👨‍💻 A C++ Software Engineer here at Huawei Hong Kong Research Center 🏢! 
-Working on AI compilers 🤖 for NPU architectures ⚙️🧠.
+I won silver at ICPC Asia Jakarta 2022 and coached students for international programming olympiads. I still love competitive programming, even when the faster solution comes to me five minutes after the contest ends.
 
-Past lives 🔄: Used to do programming competitively at competitive programming competitions. Gratefully won a silver medal 🥈 at ICPC Asia Jakarta 2022 🏆.
+[My engineering portfolio](https://kresna.creactivate.dev/) · [Projects](#software-projects) · [Brag shelf](#brag-shelf)
 
-Was also full-stack engineer, competitive programming trainer 🏋️‍♂️💻, indie game dev 🎮.
+## What I’m working on
 
-So yeah — a lot of hats 🎩. Always up for trying on more and yet still learning 📚🌱.
+- Optimizing compiler passes for AscendNPU-IR and working on Triton-Ascend.
+- Building low-latency trading systems in C++ and Python, from market data to order matching.
+- Exploring distributed systems and applied AI.
 
-🏆 **ICPC Silver Medalist (Asia Jakarta 2022)** · **Gold Medalist Open KSN/OSN 2021** · **Top 0.04% on LeetCode**
+Past lives include full-stack engineering and indie game development 🎮 I’m always up for an algorithm puzzle or a weird side project.
 
----
-
-## What's cooking
-
-- Building high-performance AscendNPU-IR at Huawei HKRC
-- Programming competitively at Competitive Programming competitions
-- Diving into distributed systems and applied AI
-- Building automated trading systems and nanosecond orderbooks for fun
-- Always down for an algorithm puzzle or a weird side project
-
-## Tools of the trade
+## Languages and tools
 
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -50,17 +41,25 @@ If we’ve ever been stuck on the same contest problem, come say hi 👋 I’m f
 - **Top 0.04% globally** on LeetCode (`kresna`)
 - Coached students to **IOI 2022 Silver**, **APIO Bronze**, and multiple national medals
 
-## Projects that keep things interesting
+## Software projects
 
-- **automated-trading-py** (private) — From market data and trading signals to order execution and evaluation. Python all the way. [Read more under Trading Systems](https://kresna.creactivate.dev/#projects).
-- **[FIX-Protocol](https://github.com/wadidaww/FIX-Protocol)** — Simplified FIX protocol in C++. Sometimes you gotta talk to exchanges.
-- **[coding-agent](https://github.com/wadidaww/coding-agent)** — AI-powered coding agent exploring LLMs and developer tooling.
-- **[ascendnpu-ir-skills](https://github.com/wadidaww/ascendnpu-ir-skills)** — Skills and tooling around Ascend NPU IR. Work-related, but still fun.
-- **[backend-template-repository](https://github.com/wadidaww/backend-template-repository)** — Clean Python backend template. Because starting from scratch every time is a drag.
-- **[learn-cpp](https://github.com/wadidaww/learn-cpp)** — C++ notes, experiments, random learnings.
-- **[algorithm-cheatsheet](https://github.com/wadidaww/algorithm-cheatsheet)** — Personal C++ algorithm cheatsheet. For when the brain forgets basic things.
+### Low-latency trading systems
 
-*(Also a high-performance orderbook that runs in nanoseconds — polishing it up before going public.)*
+- **[C++20 limit order book](https://github.com/wadidaww/order-book)** — A matching engine that fills orders by price, then arrival time. Compare tree-based, flat-array and concurrent implementations.
+- **[FIX protocol engine](https://github.com/wadidaww/FIX-Protocol)** — A C++23 implementation of the Financial Information Exchange protocol for trading applications.
+- **[Algorithmic trading in C++](https://github.com/wadidaww/automated-trading-cpp)** — A Futu OpenAPI starter project that takes market data through signal generation, risk checks and execution.
+- **[Python trading system](https://kresna.creactivate.dev/#projects)** — The code for `automated-trading-py` is private. Open **Trading Systems** in my portfolio for the backtesting and paper trading setup.
+
+### C++ and competitive programming
+
+- **[C++ algorithm cheatsheet](https://github.com/wadidaww/algorithm-cheatsheet)** — Contest templates for graph algorithms, string matching and more. For when my brain forgets the basics.
+- **[Asynchronous programming in C++](https://github.com/wadidaww/learn-cpp)** — Small experiments with futures, promises, condition variables and sockets.
+
+### AI tooling and backend development
+
+- **[AscendNPU-IR skills](https://github.com/wadidaww/ascendnpu-ir-skills)** — My workspace for experimenting with tools for Ascend NPU compiler development.
+- **[AI coding agent](https://github.com/wadidaww/coding-agent)** — An early experiment with large language models and developer tools.
+- **[Python FastAPI backend template](https://github.com/wadidaww/backend-template-repository)** — A starting point with PostgreSQL, async SQLAlchemy, Redis and Celery. Because starting from scratch every time is a drag.
 
 ## GitHub stats
 
